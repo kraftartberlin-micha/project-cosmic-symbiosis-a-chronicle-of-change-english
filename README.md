@@ -88,7 +88,7 @@ Explore the [main Project Cosmic Symbiosis repository](https://github.com/krafta
 
 This chronicle emerged through a creative exchange between Michael Kraft and artificial intelligence, with nature, human experience, and the original vision as its recurring points of reference.
 
-Annette Englhard’s thoughts, her deep connection with nature, and her conversations with Michael helped shape the project and continue to resonate throughout its world.
+Die Waldgestalt’s thoughts, her deep connection with nature, and her conversations with Michael helped shape the project and continue to resonate throughout its world.
 
 ---
 
